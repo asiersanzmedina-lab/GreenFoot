@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=FruitPlanet
+comment1.params=
+comment1.target=FruitPlanet()
+comment2.params=cantidad\ x\ y\ separacion
+comment2.target=void\ crearFilaAbejas(int,\ int,\ int,\ int)
+comment3.params=cantidad\ x\ y\ separacion
+comment3.target=void\ crearFilaDelfines(int,\ int,\ int,\ int)
+comment4.params=cantidad\ x\ y\ separacion
+comment4.target=void\ crearFilaLuperto(int,\ int,\ int,\ int)
+numComments=5
